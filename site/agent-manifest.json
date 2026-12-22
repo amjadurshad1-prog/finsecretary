@@ -1,0 +1,99 @@
+{
+  "brand": "FinSecretary Copilot",
+  "networks": [
+    {
+      "name": "finsecretary",
+      "front_man": "household_copilot",
+      "hocon": "./finsecretary.network.json",
+      "description": "Shop household bills and groceries with partner sites without saying who you are, and see what needs renewing.",
+      "tags": [
+        "household",
+        "bills",
+        "privacy",
+        "negotiation",
+        "groceries"
+      ],
+      "sample_queries": [
+        "Shop my internet bill.",
+        "Where did we overpay for groceries this month?",
+        "Check this week's grocery prices for what we usually buy.",
+        "What needs renewing in the next 90 days?",
+        "Pay my electricity bill for me."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://northlight.example",
+    "https://commons.example",
+    "https://harbourquill.example",
+    "https://maplebasket.example",
+    "https://cornerstone.example"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Agents may call only the partner sites in allowed_peers, after the visitor agrees. Sites a visitor adds by hand get only a kind of bill and a rounded amount."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "finsecretary",
+    "front_man": "household_copilot",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1668dc"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "finsecretary",
+        "front_man": "household_copilot",
+        "aliases": [
+          "finsecretary",
+          "household_copilot"
+        ],
+        "url": "finsecretary"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_household_overview",
+      "list_bills",
+      "list_renewals",
+      "get_offers",
+      "open_page",
+      "set_renewal_progress",
+      "shop_bill",
+      "log_switch",
+      "inspect_outbound_json",
+      "get_grocery_spend",
+      "check_grocery_prices",
+      "list_partner_sites",
+      "get_budget",
+      "mark_bill_paid"
+    ]
+  }
+}
