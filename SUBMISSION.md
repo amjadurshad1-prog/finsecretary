@@ -7,7 +7,7 @@ Keep all six sites live until the end of January 18.
 
 **Project name:** FinSecretary
 
-**Tagline:** Let agents shop your bills without telling anyone who you are.
+**Tagline:** Your private AI secretary for bills and documents. It finds better prices without saying who you are.
 
 **Site URL:** https://finsecretary.pages.dev
 
@@ -16,6 +16,13 @@ Keep all six sites live until the end of January 18.
 **Built with:** JavaScript, HTML, CSS, Web Crypto, IndexedDB, Cloudflare Pages
 
 ### Description
+
+**What it is**
+
+FinSecretary is a private AI secretary for a family's bills and documents. It asks suppliers
+for better prices without saying who you are, warns you when a bill or passport is due, finds
+your documents, and keeps your budget and tax records. Your records are stored encrypted in
+your own browser. There is no account to create.
 
 **The problem**
 
@@ -67,21 +74,31 @@ app was rebuilt from scratch for the challenge in December 2026: the agent netwo
 partner sites, the supplier negotiation, the firewall and consent card, the copilot, and the
 documents, budget and grocery tools.
 
-## Video script, about 1 minute 45 seconds
+## Video script, 1 minute 51 seconds
 
-The rules ask for your own voice, not an AI voice. Keep it under two minutes, with no music and
-no other company's logo. Open the site in a clean browser window with no bookmarks showing.
+The rules ask for your own voice, not an AI voice, and less than two minutes. The captions in
+the prepared video match these lines.
 
-| Time | Do this | Say this |
-| --- | --- | --- |
-| 0:00 | Show **Command center** | Hi, I'm Amjad. Shopping around saves money, but every supplier wants your personal details. FinSecretary lets agents shop your bills without saying who you are. |
-| 0:15 | **Compare offers**, choose **Internet** | This is a made-up family paying $94.99 for internet. |
-| 0:23 | **Review what will be sent** | Before anything leaves, I see it. The name, account and password stay here. Only two facts go: internet, and $95. |
-| 0:38 | **Test leak attack** | Now let's try to steal the data, seven ways. All seven are blocked. |
-| 0:50 | **Approve and send** | I approve. Three separate websites answer, each with its own agents. They are fictional suppliers for this demo. |
-| 1:05 | **Ask them to beat the best offer**, approve | I approve again, and now they compete. All three drop their price, and the best is $69. |
-| 1:18 | **Ask the copilot**, choose **What renewal is most risky?** | I can also just ask. It finds a passport that is past its date. This answer comes from rules, so it needs no AI key. |
-| 1:30 | **Firewall and proof** | Any supplier can join by publishing two actions, and the firewall is one file anyone can copy. Let agents shop for you, and keep your life private. Thank you. |
+| Time | Say this |
+| --- | --- |
+| 0:00 | Hi, I'm Amjad. This is FinSecretary, a private AI secretary for your family's bills and documents. |
+| 0:09 | To find a better price, you normally give every supplier your personal details. |
+| 0:16 | FinSecretary asks them for you, without saying who you are. |
+| 0:22 | This demo family pays $94.99 a month for internet. |
+| 0:28 | Before anything is sent, I see it. The name, account and password stay private. |
+| 0:36 | Suppliers see only two facts: internet, and $95. |
+| 0:41 | Now let's try to steal the private data, seven ways. |
+| 0:47 | All seven are blocked. |
+| 0:51 | I approve. Three separate websites answer, each with its own agents. |
+| 0:57 | They are fictional suppliers for this demo. |
+| 1:02 | I approve again, and now they compete. |
+| 1:07 | All three drop their price, and the best is $69. |
+| 1:13 | FinSecretary also sorts family documents and shows what is missing. |
+| 1:19 | It tracks the budget and tax records. |
+| 1:24 | And it shows where groceries cost too much. |
+| 1:29 | I can also just ask. It finds a passport that is past its date. |
+| 1:37 | Any supplier can join, and our privacy firewall is free for anyone to reuse. |
+| 1:45 | FinSecretary: your bills handled, your life private. Thank you. |
 
 ## Screenshots
 
