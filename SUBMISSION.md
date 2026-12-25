@@ -13,6 +13,8 @@ Keep all six sites live until the end of January 18.
 
 **Code:** https://github.com/amjadurshad1-prog/finsecretary
 
+**Video:** https://youtu.be/zQHfhG2BKHE
+
 **Built with:** JavaScript, HTML, CSS, Web Crypto, IndexedDB, Cloudflare Pages
 
 ### Description
