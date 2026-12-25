@@ -115,6 +115,6 @@ In `screenshots/`. Upload in this order: `2-consent-card.png` (use it as the cov
 - [x] Code published
 - [x] Screenshots taken
 - [ ] Try one chat with a real AI key
-- [ ] Record the video and set it to Public on YouTube
-- [ ] Fill in the Devpost form and press Submit
+- [x] Record the video and set it to Public on YouTube
+- [x] Fill in the Devpost form and press Submit
 - [ ] If you used Otari: add your Otari account email and one or two sentences on a problem you hit
